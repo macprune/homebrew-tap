@@ -1,9 +1,9 @@
 cask "macprune" do
   arch arm: "aarch64", intel: "x64"
 
-  version "3.0.0"
-  sha256 arm:   "45caeae45bbc5942616a65dab9ba12e14632a87b7e8c2f95fc339fd678ec9cb2",
-         intel: "6e2306988c787835bb45cd31cda1ae701d4dd2c7feb3cdd342a9f52c293ce4a0"
+  version "3.0.1"
+  sha256 arm:   "c69c96c3bf620eab92ccc4ea2ecf97edd0ae617765218ffbdd0fd5339ef9b7df",
+         intel: "47dd156367378b3acffb822a82ba57f31a1c20fc7871c35c21c2a2346b80470b"
 
   url "https://mp.cdn.macprune.com/releases/MacPrune_#{version}_#{arch}.dmg"
   name "MacPrune"
